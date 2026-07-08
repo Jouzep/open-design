@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "concr-tement-c-est-un-restaurant-design-system-mrcoyxr6",
+  "title": "Concrètement c'est un restaurant Design System",
+  "version": "0.1.0",
+  "description": "--- name: \"Concrètement c'est un restaurant\" category: \"Brands\" surface: \"web\" source: \"designmd://concr-tement-c-est-un-restaurant\" colors: background: \"#ffffff\" foreground: \"#111111\" accent: \"#1677ff\" surface: \"#f7f8fa",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

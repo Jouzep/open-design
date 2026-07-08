@@ -1,0 +1,47 @@
+{
+  "candidateId": "a1cecd49-729b-44d5-a8bd-5575db65dc89",
+  "projectId": "brand-concr-tement-c-est-un-restaurant-d9430e",
+  "runId": "58246622-8ecb-4003-99bf-299c095cf1de",
+  "conversationId": "9367bfb4-a55e-43c1-b3ca-e2e41920120e",
+  "provenance": {
+    "summary": "Detected from DESIGN.md, README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1783550876818
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "DESIGN.md",
+      "label": "DESIGN.md",
+      "size": 9383,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 5758,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 3073,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 1693,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 15063,
+      "copied": true
+    }
+  ]
+}
